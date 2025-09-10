@@ -1,0 +1,29 @@
+*{box-sizing: border-box}
+body{height: 100vh;
+width:100vw;margin:0;
+background-color: black;
+color: aliceblue;
+display: flex;justify-content: center;}
+
+main{width:50%;
+height: 80%;
+margin: auto;
+background-color: rgb(21, 20, 20);
+text-align: center;
+border-radius: 6%;}
+img{width:70PX;height: 70px;
+border-radius: 50%;margin-top: 10%;}
+hr{border: none;}
+
+#nom{color: rgb(236, 241, 241);
+font-size: 1.5rem;
+margin:0 0;}
+#local{color: rgb(41, 164, 123);margin:0;font-size: 1REM}
+p{font-size: 0.8REM;}
+
+div{
+BORDER:1px solid;width:80%;margin:auto  auto 30px;height: 30px;
+border-radius: 50%;
+background-color: rgb(48, 43, 43);}
+a{color:aliceblue}
+div:hover{background-color: black;}
